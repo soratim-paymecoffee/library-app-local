@@ -1,6 +1,6 @@
 # 📚 Library Management System (LibraryApp)
 
-A modern, role-based mobile library management system built with **Flutter** and powered by **Supabase**. Developed as a Year 4 Capstone / Final Year Project.
+A modern, role-based mobile library management system built with **Flutter** and powered by **Supabase**. Developed as a Year 4 Final Year Project.
 
 ---
 
@@ -107,7 +107,7 @@ lib/
    ```
 
 3. **Configure Supabase**:
-   Update your Supabase credentials in [`lib/supabase_client.dart`](file:///d:/Flutter/year-4-project/library_management_app/lib/supabase_client.dart):
+   Update your Supabase credentials in [`lib/supabase_client.dart`]
    ```dart
    const supabaseUrl = 'YOUR_SUPABASE_PROJECT_URL';
    const supabaseAnonKey = 'YOUR_SUPABASE_ANON_KEY';
