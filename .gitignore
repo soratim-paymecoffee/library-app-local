@@ -3,7 +3,16 @@
 *.log
 *.pyc
 *.swp
+*.bak
+*.tmp
 .DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
 .atom/
 .build/
 .buildlog/
@@ -12,34 +21,51 @@
 .swiftpm/
 migrate_working_dir/
 
-# IntelliJ related
+# Environment / Secrets
+.env
+.env.*
+*.env
+!.env.example
+
+# IntelliJ / Android Studio
 *.iml
 *.ipr
 *.iws
 .idea/
 
-# The .vscode folder contains launch configuration and tasks you configure in
-# VS Code which you may wish to be included in version control, so this line
-# is commented out by default.
-#.vscode/
+# Visual Studio Code
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
 
-# Flutter/Dart/Pub related
+# Flutter / Dart / Pub
 **/doc/api/
 **/ios/Flutter/.last_build_id
 .dart_tool/
+.flutter-plugins
 .flutter-plugins-dependencies
+.packages
+pubspec-overrides.yaml
+*.dill
 .pub-cache/
 .pub/
 /build/
 /coverage/
 
-# Symbolication related
-app.*.symbols
-
-# Obfuscation related
-app.*.map.json
-
-# Android Studio will place build artifacts here
+# Android Signing & Local Configuration
+local.properties
+key.properties
+*.keystore
+*.jks
+android/.gradle/
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Firebase / Service Credentials (if used)
+google-services.json
+GoogleService-Info.plist
+
+# Symbolication & Obfuscation
+app.*.symbols
+app.*.map.json
